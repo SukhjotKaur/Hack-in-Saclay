@@ -1,0 +1,13 @@
+skin_digital_twin/
+│
+├── app.py                  # Main Streamlit app (UI)
+├── digital_twin/
+│   ├── __init__.py
+│   ├── twin.py              # Core skin simulation logic
+│   ├── risk.py              # Risk assessment logic
+│
+├── utils/
+│   ├── visualization.py     # Plotting helpers
+│
+├── requirements.txt
+└── README.md
